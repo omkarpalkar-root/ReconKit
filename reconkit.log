@@ -1,0 +1,110 @@
+2026-07-31 03:33:07,682 - INFO - Starting ReconKit
+2026-07-31 03:33:07,682 - INFO - Target validated: reconkit.com
+2026-07-31 03:33:10,360 - ERROR - IP resolution failed
+2026-07-31 10:01:00,631 - INFO - Starting ReconKit
+2026-07-31 10:01:00,631 - INFO - Target validated: reconkit.com
+2026-07-31 10:01:01,034 - ERROR - IP resolution failed
+2026-07-31 10:38:13,043 - INFO - Logger test successful
+2026-07-31 10:38:46,236 - INFO - Target validated: example.com
+2026-07-31 10:38:46,249 - INFO - IP resolved: 104.20.23.154
+2026-07-31 10:38:46,274 - INFO - DNS lookup successful: {'hostname': 'example.com', 'aliases': [], 'addresses': ['172.66.147.243', '104.20.23.154']}
+2026-08-01 10:42:55,656 - INFO - Target validated: example.com
+2026-08-01 10:42:55,663 - INFO - IP resolved: 104.20.23.154
+2026-08-01 10:42:55,672 - INFO - DNS lookup successful: {'hostname': 'example.com', 'aliases': [], 'addresses': ['172.66.147.243', '104.20.23.154']}
+2026-08-01 10:42:55,888 - INFO - HTTPS request successful: 200
+2026-08-01 10:42:55,888 - INFO - HTTP request successful: 200
+2026-08-01 10:57:06,093 - INFO - Target validated: example.com
+2026-08-01 10:57:06,098 - INFO - IP resolved: 172.66.147.243
+2026-08-01 10:57:06,112 - INFO - DNS lookup successful: {'hostname': 'example.com', 'aliases': [], 'addresses': ['104.20.23.154', '172.66.147.243']}
+2026-08-01 10:57:06,203 - INFO - HTTPS request successful: 200
+2026-08-01 10:57:06,204 - INFO - HTTP request successful: 200
+2026-08-01 11:01:36,855 - INFO - Target validated: example.com
+2026-08-01 11:01:36,861 - INFO - IP resolved: 172.66.147.243
+2026-08-01 11:01:36,872 - INFO - DNS lookup successful: {'hostname': 'example.com', 'aliases': [], 'addresses': ['104.20.23.154', '172.66.147.243']}
+2026-08-01 11:01:36,997 - INFO - HTTPS request successful: 200
+2026-08-01 11:01:36,997 - INFO - HTTP request successful: 200
+2026-08-01 11:10:02,475 - INFO - Target validated: example.com
+2026-08-01 11:10:02,479 - INFO - IP resolved: 172.66.147.243
+2026-08-01 11:10:02,486 - INFO - DNS lookup successful: {'hostname': 'example.com', 'aliases': [], 'addresses': ['172.66.147.243', '104.20.23.154']}
+2026-08-01 11:10:02,559 - INFO - HTTPS request successful: 200
+2026-08-01 11:10:02,560 - INFO - HTTP request successful: 200
+2026-08-01 11:16:06,375 - INFO - Target validated: example.com
+2026-08-01 11:16:06,379 - INFO - IP resolved: 172.66.147.243
+2026-08-01 11:16:06,386 - INFO - DNS lookup successful: {'hostname': 'example.com', 'aliases': [], 'addresses': ['104.20.23.154', '172.66.147.243']}
+2026-08-01 11:16:06,459 - INFO - HTTPS request successful: 200
+2026-08-01 11:16:06,459 - INFO - HTTP request successful: 200
+2026-08-01 11:21:11,183 - INFO - Target validated: example.com
+2026-08-01 11:21:11,214 - INFO - IP resolved: 172.66.147.243
+2026-08-01 11:21:11,284 - INFO - DNS lookup successful: {'hostname': 'example.com', 'aliases': [], 'addresses': ['104.20.23.154', '172.66.147.243']}
+2026-08-01 11:21:11,454 - INFO - HTTPS request successful: 200
+2026-08-01 11:21:11,454 - INFO - HTTP request successful: 200
+2026-08-02 00:45:21,527 - INFO - Target validated: example.com
+2026-08-02 00:45:21,597 - INFO - IP resolved: 104.20.23.154
+2026-08-02 00:45:21,685 - INFO - DNS lookup successful: {'hostname': 'example.com', 'aliases': [], 'addresses': ['172.66.147.243', '104.20.23.154']}
+2026-08-02 00:45:22,106 - INFO - HTTPS request successful: 200
+2026-08-02 00:45:22,107 - INFO - HTTP request successful: 200
+2026-08-02 00:58:50,698 - INFO - Target validated: example.com
+2026-08-02 00:58:50,703 - INFO - IP resolved: 104.20.23.154
+2026-08-02 00:58:50,710 - INFO - DNS lookup successful: {'hostname': 'example.com', 'aliases': [], 'addresses': ['104.20.23.154', '172.66.147.243']}
+2026-08-02 00:58:50,790 - INFO - HTTPS request successful: 200
+2026-08-02 00:58:50,790 - INFO - HTTP request successful: 200
+2026-08-02 02:59:56,063 - INFO - Target validated: example.com
+2026-08-02 02:59:56,075 - INFO - IP resolved: 172.66.147.243
+2026-08-02 02:59:56,082 - INFO - DNS lookup successful: {'hostname': 'example.com', 'aliases': [], 'addresses': ['172.66.147.243', '104.20.23.154']}
+2026-08-02 02:59:56,186 - INFO - HTTPS request successful: 200
+2026-08-02 02:59:56,187 - INFO - HTTP request successful: 200
+2026-08-02 03:20:00,951 - INFO - Target validated: example.com
+2026-08-02 03:20:00,956 - INFO - IP resolved: 104.20.23.154
+2026-08-02 03:20:00,966 - INFO - DNS lookup successful: {'hostname': 'example.com', 'aliases': [], 'addresses': ['172.66.147.243', '104.20.23.154']}
+2026-08-02 03:20:01,061 - INFO - HTTPS request successful: 200
+2026-08-02 03:20:01,061 - INFO - HTTP request successful: 200
+2026-08-03 01:18:14,230 - INFO - Target validated: example.com
+2026-08-03 01:18:14,237 - INFO - IP resolved: 172.66.147.243
+2026-08-03 01:18:14,245 - INFO - DNS lookup successful: {'hostname': 'example.com', 'aliases': [], 'addresses': ['172.66.147.243', '104.20.23.154']}
+2026-08-03 01:18:14,342 - INFO - HTTPS request successful: 200
+2026-08-03 01:18:14,342 - INFO - HTTP request successful: 200
+2026-08-03 01:21:58,153 - INFO - Target validated: example.com
+2026-08-03 01:21:58,156 - INFO - IP resolved: 172.66.147.243
+2026-08-03 01:21:58,167 - INFO - DNS lookup successful: {'hostname': 'example.com', 'aliases': [], 'addresses': ['104.20.23.154', '172.66.147.243']}
+2026-08-03 01:21:58,281 - INFO - HTTPS request successful: 200
+2026-08-03 01:21:58,282 - INFO - HTTP request successful: 200
+2026-08-03 01:30:55,749 - INFO - Target validated: example.com
+2026-08-03 01:30:55,753 - INFO - IP resolved: 104.20.23.154
+2026-08-03 01:30:55,765 - INFO - DNS lookup successful: {'hostname': 'example.com', 'aliases': [], 'addresses': ['172.66.147.243', '104.20.23.154']}
+2026-08-03 01:30:55,859 - INFO - HTTPS request successful: 200
+2026-08-03 01:30:55,860 - INFO - HTTP request successful: 200
+2026-08-03 01:55:20,535 - INFO - Target validated: example.com
+2026-08-03 01:55:20,571 - INFO - IP resolved: 104.20.23.154
+2026-08-03 01:55:20,647 - INFO - DNS lookup successful: {'hostname': 'example.com', 'aliases': [], 'addresses': ['104.20.23.154', '172.66.147.243']}
+2026-08-03 01:55:20,801 - INFO - HTTPS request successful: 200
+2026-08-03 01:55:20,801 - INFO - HTTP request successful: 200
+2026-08-03 01:59:14,779 - INFO - Target validated: example.com
+2026-08-03 01:59:14,784 - INFO - IP resolved: 172.66.147.243
+2026-08-03 01:59:14,791 - INFO - DNS lookup successful: {'hostname': 'example.com', 'aliases': [], 'addresses': ['172.66.147.243', '104.20.23.154']}
+2026-08-03 01:59:14,858 - INFO - HTTPS request successful: 200
+2026-08-03 01:59:14,858 - INFO - HTTP request successful: 200
+2026-08-03 02:02:35,420 - INFO - Target validated: example.com
+2026-08-03 02:02:35,425 - INFO - IP resolved: 172.66.147.243
+2026-08-03 02:02:35,430 - INFO - DNS lookup successful: {'hostname': 'example.com', 'aliases': [], 'addresses': ['172.66.147.243', '104.20.23.154']}
+2026-08-03 02:02:35,522 - INFO - HTTPS request successful: 200
+2026-08-03 02:02:35,522 - INFO - HTTP request successful: 200
+2026-08-03 02:10:05,084 - INFO - Target validated: example.com
+2026-08-03 02:10:05,097 - INFO - IP resolved: 172.66.147.243
+2026-08-03 02:10:05,111 - INFO - DNS lookup successful: {'hostname': 'example.com', 'aliases': [], 'addresses': ['172.66.147.243', '104.20.23.154']}
+2026-08-03 02:10:05,208 - INFO - HTTPS request successful: 200
+2026-08-03 02:10:05,208 - INFO - HTTP request successful: 200
+2026-08-03 02:24:21,856 - INFO - Target validated: example.com
+2026-08-03 02:24:21,861 - INFO - IP resolved: 104.20.23.154
+2026-08-03 02:24:21,874 - INFO - DNS lookup successful: {'hostname': 'example.com', 'aliases': [], 'addresses': ['104.20.23.154', '172.66.147.243']}
+2026-08-03 02:24:21,987 - INFO - HTTPS request successful: 200
+2026-08-03 02:24:21,988 - INFO - HTTP request successful: 200
+2026-08-03 02:26:47,338 - INFO - Target validated: example.com
+2026-08-03 02:26:47,342 - INFO - IP resolved: 104.20.23.154
+2026-08-03 02:26:47,348 - INFO - DNS lookup successful: {'hostname': 'example.com', 'aliases': [], 'addresses': ['172.66.147.243', '104.20.23.154']}
+2026-08-03 02:26:47,426 - INFO - HTTPS request successful: 200
+2026-08-03 02:26:47,427 - INFO - HTTP request successful: 200
+2026-08-03 02:29:35,087 - INFO - Target validated: wipro.com
+2026-08-03 02:29:35,114 - INFO - IP resolved: 18.205.78.10
+2026-08-03 02:29:35,119 - INFO - DNS lookup successful: {'hostname': 'wipro.com', 'aliases': [], 'addresses': ['18.205.78.10']}
+2026-08-03 02:29:43,424 - INFO - HTTPS request successful: 200
+2026-08-03 02:29:43,424 - INFO - HTTP request successful: 200

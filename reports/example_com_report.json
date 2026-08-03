@@ -1,0 +1,78 @@
+{
+    "target": "example.com",
+    "ip": "104.20.23.154",
+    "dns": {
+        "hostname": "example.com",
+        "aliases": [],
+        "addresses": [
+            "172.66.147.243",
+            "104.20.23.154"
+        ]
+    },
+    "http": {
+        "https": {
+            "status_code": 200,
+            "final_url": "https://example.com/",
+            "server": "cloudflare",
+            "content_type": "text/html"
+        },
+        "http": {
+            "status_code": 200,
+            "final_url": "http://example.com/",
+            "server": "cloudflare",
+            "content_type": "text/html"
+        }
+    },
+    "security_headers": {
+        "Content-Security-Policy": {
+            "present": false,
+            "value": null
+        },
+        "Strict-Transport-Security": {
+            "present": false,
+            "value": null
+        },
+        "X-Content-Type-Options": {
+            "present": false,
+            "value": null
+        },
+        "X-Frame-Options": {
+            "present": false,
+            "value": null
+        },
+        "Referrer-Policy": {
+            "present": false,
+            "value": null
+        },
+        "Permissions-Policy": {
+            "present": false,
+            "value": null
+        }
+    },
+    "robots": {
+        "url": "https://example.com/robots.txt",
+        "status_code": 404,
+        "exists": false,
+        "content": "<!doctype html><html lang=\"en\"><head><title>Example Domain</title><link rel=\"icon\" href=\"data:,\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><style>body{background:#eee;width:60vw;margin:15vh auto;font-family:system-ui,sans-serif}h1{font-size:1.5em}div{opacity:0.8}a:link,a:visited{color:#348}</style></head><body><div><h1>Example Domain</h1><p>This domain is for use in documentation examples without needing permission. Avoid use in operations.</p><p><a href=\"https://iana.org/domains/example\">Learn more</a></p></div></body></html>\n"
+    },
+    "technology": [
+        "Server: cloudflare"
+    ],
+    "ports": [
+        {
+            "port": 80,
+            "service": "HTTP",
+            "state": "open"
+        },
+        {
+            "port": 443,
+            "service": "HTTPS",
+            "state": "open"
+        },
+        {
+            "port": 8080,
+            "service": "HTTP",
+            "state": "open"
+        }
+    ]
+}

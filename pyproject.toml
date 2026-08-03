@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reconkit"
+version = "1.0.0"
+description = "A lightweight Python reconnaissance tool"
+requires-python = ">=3.9"
+dependencies = [
+    "requests"
+]
+
+[project.scripts]
+reconkit = "reconkit.main:main"
+
+
+[tool.setuptools.packages.find]
+include = ["reconkit*"]

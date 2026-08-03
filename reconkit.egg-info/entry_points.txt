@@ -1,0 +1,2 @@
+[console_scripts]
+reconkit = reconkit.main:main

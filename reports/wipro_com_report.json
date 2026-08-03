@@ -1,0 +1,70 @@
+{
+    "target": "wipro.com",
+    "ip": "18.205.78.10",
+    "dns": {
+        "hostname": "wipro.com",
+        "aliases": [],
+        "addresses": [
+            "18.205.78.10"
+        ]
+    },
+    "http": {
+        "https": {
+            "status_code": 200,
+            "final_url": "https://www.wipro.com/",
+            "server": null,
+            "content_type": "text/html;charset=utf-8"
+        },
+        "http": {
+            "status_code": 200,
+            "final_url": "https://www.wipro.com/",
+            "server": null,
+            "content_type": "text/html;charset=utf-8"
+        }
+    },
+    "security_headers": {
+        "Content-Security-Policy": {
+            "present": true,
+            "value": "upgrade-insecure-requests;default-src 'self' https://fonts.gstatic.com https://maxcdn.bootstrapcdn.com https://app-ab39.marketo.com https://cookiesapac.blob.core.windows.net https://cdn-apac.onetrust.com https://use.typekit.net;script-src 'strict-dynamic' 'nonce-MTc4NTczODU4NjA3MTAuMDY2MTU1Nzk=' 'self' https://6sc.co https://6sense.com https://youtube.com https://googletagmanager.com https://licdn.com https://cloudfront.com https://cloudfront.net https://mktoutil.com https://assets.adobedtm.com https://wipro.com https://match.prod.bidr.io https://google-analytics.com https://analytics.twitter.com https://static.ads-twitter.com https://twitter.com https://t.co https://marketo.com https://marketo.net https://geolocation.onetrust.com https://privacyportal-apac.onetrust.com https://cookiesapac.blob.core.windows.net https://maxcdn.bootstrapcdn.com https://ssl.p.jwpcdn.com https://content.jwplatform.com https://use.typekit.net https://b.clarity.ms https://ipv6.6sc.co https://l.clarity.ms https://player.vimeo.com https://privacyportal-apac.onetrust.com https://q.clarity.ms https://wiprolimited.sc.omtrdc.net https://www.googleadservices.com https://www.youtube.com https://app-ab39.marketo.com;connect-src 'self' https://secure.adnxs.com https://6sc.co https://6sense.com https://stats.g.doubleclick.net https://analytics.google.com https://www.google-analytics.com/ https://823-vdb-175.mktoresp.com wss://ws16.hotjar.com wss://ws8.hotjar.com wss://hotjar.com https://d.adroll.com https://hotjar.io https://api.company-target.com https://921-uou-112.mktoresp.com https://sc.omtrdc.net https://tt.omtrdc.net https://assets.adobedtm.com https://figma.com https://dpm.demdex.net https://cookiesapac.blob.core.windows.net https://maxcdn.bootstrapcdn.com 'nonce-MTc4NTczODU4NjA3MTAuMDY2MTU1Nzk=' https://cdn.linkedin.oribi.io https://px.ads.linkedin.com https://www.google.com https://clarity.ms https://vimeo.com https://app-ab39.marketo.com https://cdn-apac.onetrust.com https://geolocation.onetrust.com https://b.clarity.ms/ https://c.6sc.co/ https://epsilon.6sense.com https://f.clarity.ms https://y.clarity.ms https://e.clarity.ms https://s.clarity.ms https://ipv6.6sc.co/ https://l.clarity.ms https://player.vimeo.com https://privacyportal-apac.onetrust.com https://q.clarity.ms https://stackpath.bootstrapcdn.com https://vc.hotjar.io https://wiprolimited.sc.omtrdc.net https://www.googletagmanager.com https://www.youtube.com https://www.google.co.in https://k.clarity.ms https://a.clarity.ms https://z.clarity.ms https://d.clarity.ms https://n.clarity.ms;style-src 'self' 'nonce-MTc4NTczODU4NjA3MTAuMDY2MTU1Nzk=' 'sha256-owhQqzr0aQ+st+ysQU7uEhtexhClLSiyKYJb+2ph8jY=' https://appirio.com https://maxcdn.bootstrapcdn.com https://go.wipro.com https://app-ab39.marketo.com https://cookiesapac.blob.core.windows.net https://cdn-apac.onetrust.com https://fonts.googleapis.com https://stackpath.bootstrapcdn.com https://use.typekit.net https://p.typekit.net https://app-static.turtl.co/embed/turtl.embed.v1.css https://b.clarity.ms/ https://c.6sc.co/ https://e.clarity.ms/ https://epsilon.6sense.com https://go.pardot.com https://ipv6.6sc.co/ https://l.clarity.ms https://player.vimeo.com https://privacyportal-apac.onetrust.com https://q.clarity.ms https://stackpath.bootstrapcdn.com https://wiprolimited.sc.omtrdc.net https://www.googleadservices.com https://www.googletagmanager.com https://www.youtube.com;frame-src 'self' https://vimeo.com https://appirio.com https://share.transistor.fm https://go.wipro.com https://spark.adobe.com https://hotjar.com https://demdex.net https://www.google.com https://doubleclick.net https://youtube-nocookie.com https://youtube.com https://app-ab39.marketo.com https://www.facebook.com https://assets.adobedtm.com https://figma.com https://explore.wipro.com/ https://www.googletagmanager.com/ 'nonce-MTc4NTczODU4NjA3MTAuMDY2MTU1Nzk=' https://b.clarity.ms/ https://c.6sc.co/ https://epsilon.6sense.com https://f.clarity.ms https://ipv6.6sc.co/ https://privacyportal-apac.onetrust.com https://q.clarity.ms https://player.vimeo.com https://www.youtube.com https://www.youtube-nocookie.com https://www.figma.com/ https://embed.figma.com/;img-src 'self' data: https://demdex.net https://cm.everesttech.net https://i.ytimg.com/ https://prd.jwpltx.com https://www.google.com https://www.facebook.com https://app-ab39.marketo.com https://www.google.co.in https://wiprolimited.sc.omtrdc.net https://p.typekit.net https://s7ap1.scene7.com https://cdn-apac.onetrust.com https://www.googletagmanager.com https://b.6sc.co https://px.ads.linkedin.com https://c.clarity.ms https://c.bing.com https://go.wipro.com;form-action https://facebook.com https://app-ab39.marketo.com 'nonce-MTc4NTczODU4NjA3MTAuMDY2MTU1Nzk=';object-src 'none';frame-ancestors 'self';media-src 'self' https://youtube.com 'nonce-MTc4NTczODU4NjA3MTAuMDY2MTU1Nzk=';base-uri 'none';report-uri /bin/csp-report-logger;"
+        },
+        "Strict-Transport-Security": {
+            "present": true,
+            "value": "max-age=31536000; includeSubdomains; preload"
+        },
+        "X-Content-Type-Options": {
+            "present": true,
+            "value": "nosniff"
+        },
+        "X-Frame-Options": {
+            "present": true,
+            "value": "SAMEORIGIN"
+        },
+        "Referrer-Policy": {
+            "present": true,
+            "value": "strict-origin-when-cross-origin"
+        },
+        "Permissions-Policy": {
+            "present": true,
+            "value": "geolocation=(), microphone=(), camera=(), payment=(), usb=()"
+        }
+    },
+    "robots": {
+        "url": "https://wipro.com/robots.txt",
+        "status_code": 200,
+        "exists": true,
+        "content": "# Robots_Production.txt for wipro.com\n# robots.txt for wipro.com\n\nUser-agent: *\n\n \n\nDisallow: /sites\n\n \n\nDisallow: /search/\n\n \n\nDisallow: /content/dam/nexus/gated/\n\n \n\nDisallow: /event/\n\nDisallow: /content/dam/nexus/en/service-lines/business-process/pdfs/visionedge-eula-6.7.1.pdf\n\n \n\nDisallow: /cybersecurity/advisory-crowdstrike-falcon-sensor-issues\n\nDisallow: /cybersecurity/advisory-crowdstrike-falcon-sensor-issues/\n\nDisallow: /content/nexus/en/newsroom/press-releases/2025/wipro-appoints-sandeep-dhar-as-global-head-of-its-gcc-practice\n\nDisallow: /newsroom/press-releases/2025/wipro-appoints-sandeep-dhar-as-global-head-of-its-gcc-practice/\n\n\nDisallow: /content/dam/nexus/en/service-lines/business-process/pdfs/general-tcs-v11-14-august-2024.pdf\n\n \n\nSitemap: https://www.wipro.com/sitemap.xml\n"
+    },
+    "technology": [],
+    "ports": [
+        {
+            "port": 80,
+            "service": "HTTP",
+            "state": "open"
+        },
+        {
+            "port": 443,
+            "service": "HTTPS",
+            "state": "open"
+        }
+    ]
+}
